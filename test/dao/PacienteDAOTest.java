@@ -1,7 +1,5 @@
-package test.dao;
+package dao;
 
-import dao.PacienteDAO;
-import dao.DAOFactory;
 import modelo.Paciente;
 import org.junit.Before;
 import org.junit.Test;

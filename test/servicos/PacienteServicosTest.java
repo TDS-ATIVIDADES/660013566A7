@@ -1,6 +1,5 @@
-package test.servicos;
+package servicos;
 
-import servicos.PacienteServicos;
 import modelo.Paciente;
 import org.junit.Before;
 import org.junit.Test;

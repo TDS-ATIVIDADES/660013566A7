@@ -1,7 +1,5 @@
-package test.dao;
+package dao;
 
-import dao.ConvenioDAO;
-import dao.DAOFactory;
 import modelo.Convenio;
 import org.junit.Before;
 import org.junit.Test;

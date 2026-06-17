@@ -1,6 +1,5 @@
-package test.servicos;
+package servicos;
 
-import servicos.ConvenioServicos;
 import org.junit.Before;
 import org.junit.Test;
 import static org.junit.Assert.*;
